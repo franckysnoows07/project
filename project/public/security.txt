@@ -1,0 +1,73 @@
+Contact: mailto:hello@luxiway.com
+Contact: tel:+33601963352
+Preferred-Languages: fr, en
+Canonical: https://luxiway.com/.well-known/security.txt
+Policy: https://luxiway.com/privacy
+Hiring: https://luxiway.com/careers
+Acknowledgments: https://luxiway.com/security/hall-of-fame
+
+# Security Policy
+
+We take the security of LUXIWAY™ systems and our customers' data seriously.
+
+## Reporting a Vulnerability
+
+If you believe you have found a security vulnerability, please report it to us as described below.
+
+**Please do NOT:**
+- Publicly disclose the issue before we have addressed it
+- Access or modify data that does not belong to you
+- Perform Denial of Service attacks
+- Spam or social engineer our staff or customers
+
+**Please DO:**
+- Report the issue to hello@luxiway.com
+- Provide detailed information about the vulnerability
+- Allow reasonable time for us to address the issue (90 days)
+- Act in good faith to avoid privacy violations and service disruption
+
+## Response Timeline
+
+- **Initial Response:** Within 48 hours
+- **Status Update:** Within 7 days
+- **Resolution Target:** Within 90 days
+
+## Scope
+
+**In Scope:**
+- luxiway.com and all subdomains
+- LUXIWAY™ mobile applications
+- LUXIWAY™ APIs and web services
+
+**Out of Scope:**
+- Third-party services (Stripe, PayPal, Supabase)
+- Social engineering attacks
+- Physical security issues
+
+## Reward
+
+While we currently do not have a bug bounty program, we will:
+- Publicly acknowledge responsible researchers (with permission)
+- Provide swag and recognition for significant findings
+- Consider a bug bounty program in the future
+
+## Legal
+
+We will not pursue legal action against researchers who:
+- Follow this security policy
+- Report vulnerabilities in good faith
+- Do not violate laws or regulations
+- Do not compromise customer data or service availability
+
+## PGP Key
+
+PGP key for encrypted communications:
+[To be added - generate PGP key pair]
+
+---
+
+**Company:** SOUTH BUYER SASU (LUXIWAY™)
+**Address:** 81 Boulevard du Grand Cerf, 86000 Poitiers, France
+**RCS:** POITIERS 888 173 937
+**Last Updated:** 2025-10-01
+**Version:** 1.0

@@ -1,0 +1,155 @@
+╔══════════════════════════════════════════════════════════════╗
+║        ✅ ROLLBACK SÉCURITÉ - VALIDATION IMMÉDIATE          ║
+╚══════════════════════════════════════════════════════════════╝
+
+🎯 OBJECTIF :
+─────────────────────────────────────────────────────────────
+Retour à configuration simple AVANT durcissement sécurité
+─────────────────────────────────────────────────────────────
+
+✅ CHANGEMENTS APPLIQUÉS :
+─────────────────────────────────────────────────────────────
+vite.config.ts :
+  ✓ Plugin 'security-headers' SUPPRIMÉ
+  ✓ Tous headers HTTP SUPPRIMÉS (X-Frame, CSP, HSTS, etc.)
+  ✓ CORS ouvert (origin: *)
+  ✓ Configuration simplifiée (40 lignes)
+
+Résultat :
+  ✓ Aucune restriction sécurité
+  ✓ Compatible tous environnements
+  ✓ Aucun blocage iframe
+─────────────────────────────────────────────────────────────
+
+🚀 COMMANDE À LANCER :
+─────────────────────────────────────────────────────────────
+npm run dev
+─────────────────────────────────────────────────────────────
+
+📊 VÉRIFICATIONS :
+─────────────────────────────────────────────────────────────
+Le serveur devrait démarrer SANS AUCUNE ERREUR :
+
+  VITE v5.4.8  ready in 279 ms
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://[IP]:5173/
+
+URL WebContainer (si applicable) :
+  → https://***.webcontainer-api.io
+
+OUVRIR URL → Le site doit s'afficher SANS :
+  ✓ Message "refusé de se connecter"
+  ✓ Erreur "Refused to display in a frame"
+  ✓ Erreur CSP dans console (F12)
+─────────────────────────────────────────────────────────────
+
+✅ TESTS DE VALIDATION :
+─────────────────────────────────────────────────────────────
+1. Build production :
+   npm run build
+   Résultat : ✓ built in 3.06s
+
+2. TypeScript :
+   npm run typecheck
+   Résultat : ✓ 0 errors
+
+3. Configuration :
+   cat vite.config.ts | grep -c "security"
+   Résultat : 0 (aucune mention)
+─────────────────────────────────────────────────────────────
+
+🗑️ ÉLÉMENTS SUPPRIMÉS :
+─────────────────────────────────────────────────────────────
+Headers HTTP (11 headers supprimés) :
+  ❌ X-Content-Type-Options
+  ❌ X-XSS-Protection
+  ❌ X-Frame-Options
+  ❌ Referrer-Policy
+  ❌ Permissions-Policy
+  ❌ Content-Security-Policy (CSP)
+  ❌ Strict-Transport-Security (HSTS)
+  ❌ Cross-Origin-Opener-Policy (COOP)
+  ❌ Cross-Origin-Embedder-Policy (COEP)
+  ❌ Cross-Origin-Resource-Policy
+  ❌ Access-Control-Allow-Origin (restreint)
+
+Logique conditionnelle :
+  ❌ mode === 'development'
+  ❌ isWebContainer
+  ❌ Headers adaptatifs dev/prod
+─────────────────────────────────────────────────────────────
+
+✅ ÉLÉMENTS PRÉSERVÉS :
+─────────────────────────────────────────────────────────────
+Code métier :
+  ✓ Tous composants React
+  ✓ Toutes pages
+  ✓ Contexts (Auth, Language)
+  ✓ Intégration Supabase
+
+Pages légales :
+  ✓ Mentions légales
+  ✓ CGV / CGU
+  ✓ Confidentialité
+  ✓ Cookies
+  ✓ DPA
+
+Design :
+  ✓ Police Montserrat
+  ✓ Branding LUXIWAY™
+  ✓ Footer premium
+  ✓ Thème complet
+─────────────────────────────────────────────────────────────
+
+⚠️ SÉCURITÉ :
+─────────────────────────────────────────────────────────────
+Score actuel : 0% (AUCUNE protection)
+
+Vulnérabilités possibles :
+  ⚠️ XSS (Cross-Site Scripting)
+  ⚠️ Clickjacking
+  ⚠️ MIME sniffing
+  ⚠️ Cross-origin leaks
+
+🚨 NE PAS DÉPLOYER EN PRODUCTION DANS CET ÉTAT
+─────────────────────────────────────────────────────────────
+
+📚 DOCUMENTATION :
+─────────────────────────────────────────────────────────────
+ROLLBACK_SECURITY.md  → Guide complet rollback
+SECURITY_*.md         → Guides sécurité (pour réactiver)
+vite.config.ts        → Configuration simplifiée
+─────────────────────────────────────────────────────────────
+
+🔄 POUR RÉACTIVER LA SÉCURITÉ :
+─────────────────────────────────────────────────────────────
+Consulter ROLLBACK_SECURITY.md section "Comment réactiver"
+─────────────────────────────────────────────────────────────
+
+✅ CHECKLIST DE VALIDATION :
+─────────────────────────────────────────────────────────────
+[ ] npm run dev démarre sans erreur
+[ ] URL s'affiche dans console
+[ ] Site accessible dans navigateur
+[ ] Aucune erreur console (F12)
+[ ] Pages légales accessibles
+[ ] Footer visible
+[ ] Montserrat s'affiche
+[ ] Navigation fonctionne
+[ ] Login/Signup accessible
+
+Si TOUS ✓ → ROLLBACK RÉUSSI !
+─────────────────────────────────────────────────────────────
+
+🎯 PROCHAINE ÉTAPE :
+─────────────────────────────────────────────────────────────
+1. Lancez : npm run dev
+2. Ouvrez : http://localhost:5173 (ou URL WebContainer)
+3. Validez : Site fonctionne sans erreur
+4. Développez : Configuration simple et fonctionnelle
+─────────────────────────────────────────────────────────────
+
+ROLLBACK TERMINÉ ✅
+Date : October 1, 2025
+État : Configuration simplifiée (avant sécurité)
+Build : ✓ 3.06s | TypeScript : ✓ 0 errors
